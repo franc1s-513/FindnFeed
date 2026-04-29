@@ -35,7 +35,7 @@ export default function Marketplace() {
 
   const fetchItems = async () => {
     try {
-      const res = await fetch('http://localhost:3001/api/marketplace');
+      const res = await fetch('http://localhost:5000/api/marketplace');
       const data = await res.json();
       setItems(data);
     } catch (err) {
@@ -49,7 +49,7 @@ export default function Marketplace() {
     e.preventDefault();
     try {
       const token = localStorage.getItem('nexus_token');
-      const res = await fetch('http://localhost:3001/api/marketplace', {
+      const res = await fetch('http://localhost:5000/api/marketplace', {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/json',
@@ -127,8 +127,12 @@ export default function Marketplace() {
             ) : (
               filteredItems.map(item => (
                 <div key={item.id} className="glass-panel" style={{ display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
-                  <div style={{ height: '160px', background: '#F3F4F6', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-dim)' }}>
-                    <ShoppingBag size={48} />
+                  <div style={{ height: '160px', background: '#F3F4F6', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
+                    {item.images && item.images.length > 0 ? (
+                      <img src={item.images[0]} alt={item.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                    ) : (
+                      <ShoppingBag size={48} color="var(--text-dim)" />
+                    )}
                   </div>
                   <div style={{ padding: '1.25rem', flex: 1, display: 'flex', flexDirection: 'column' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>

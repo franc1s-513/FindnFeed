@@ -59,9 +59,9 @@ app.use((req, res, next) => {
 
 // Routes
 app.use('/api/auth', require('./routes/authRoutes'));
-// app.use('/api/canteen', require('./routes/canteenRoutes'));
-// app.use('/api/lostfound', require('./routes/lostFoundRoutes'));
-// app.use('/api/marketplace', require('./routes/marketplaceRoutes'));
+app.use('/api/canteen', require('./routes/canteenRoutes'));
+app.use('/api/lostfound', require('./routes/lostFoundRoutes'));
+app.use('/api/marketplace', require('./routes/marketplaceRoutes'));
 
 // Health check endpoint
 app.get('/api/health', (req, res) => {

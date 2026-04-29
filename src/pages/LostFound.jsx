@@ -28,7 +28,7 @@ export default function LostFound() {
 
   const fetchItems = async () => {
     try {
-      const res = await fetch('http://localhost:3001/api/lostfound');
+      const res = await fetch('http://localhost:5000/api/lostfound');
       const data = await res.json();
       setItems(data);
     } catch (err) {
@@ -42,7 +42,7 @@ export default function LostFound() {
     e.preventDefault();
     try {
       const token = localStorage.getItem('nexus_token');
-      const res = await fetch('http://localhost:3001/api/lostfound', {
+      const res = await fetch('http://localhost:5000/api/lostfound', {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/json',
@@ -75,7 +75,7 @@ export default function LostFound() {
   const handleClaim = async (id) => {
     try {
       const token = localStorage.getItem('nexus_token');
-      const res = await fetch(`http://localhost:3001/api/lostfound/${id}`, {
+      const res = await fetch(`http://localhost:5000/api/lostfound/${id}`, {
         method: 'PATCH',
         headers: { 
           'Content-Type': 'application/json',

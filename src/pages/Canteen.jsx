@@ -25,7 +25,7 @@ export default function Canteen() {
 
   const fetchCanteenData = async () => {
     try {
-      const res = await fetch('http://localhost:3001/api/canteen');
+      const res = await fetch('http://localhost:5000/api/canteen');
       const data = await res.json();
       setMenu(data.menu);
       setOrders(data.orders);
@@ -56,7 +56,7 @@ export default function Canteen() {
   const handlePlaceOrder = async () => {
     try {
       const token = localStorage.getItem('nexus_token');
-      const res = await fetch('http://localhost:3001/api/canteen/order', {
+      const res = await fetch('http://localhost:5000/api/canteen/order', {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/json',

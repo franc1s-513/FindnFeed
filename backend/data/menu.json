@@ -1,0 +1,12 @@
+[
+  { "id": "m1", "name": "Idli (2 pcs)", "category": "Breakfast", "price": 20, "prepTime": 5, "isVeg": true, "available": true, "emoji": "🍚" },
+  { "id": "m2", "name": "Dosa", "category": "Breakfast", "price": 30, "prepTime": 8, "isVeg": true, "available": true, "emoji": "🫓" },
+  { "id": "m3", "name": "Pongal", "category": "Breakfast", "price": 25, "prepTime": 6, "isVeg": true, "available": true, "emoji": "🍛" },
+  { "id": "m4", "name": "Veg Meals", "category": "Lunch", "price": 60, "prepTime": 10, "isVeg": true, "available": true, "emoji": "🍱" },
+  { "id": "m5", "name": "Chicken Biryani", "category": "Lunch", "price": 90, "prepTime": 15, "isVeg": false, "available": true, "emoji": "🍗" },
+  { "id": "m6", "name": "Veg Fried Rice", "category": "Lunch", "price": 55, "prepTime": 12, "isVeg": true, "available": true, "emoji": "🍜" },
+  { "id": "m7", "name": "Samosa (2 pcs)", "category": "Snacks", "price": 15, "prepTime": 3, "isVeg": true, "available": true, "emoji": "🥟" },
+  { "id": "m8", "name": "Egg Roll", "category": "Snacks", "price": 35, "prepTime": 7, "isVeg": false, "available": true, "emoji": "🌯" },
+  { "id": "m9", "name": "Tea", "category": "Beverages", "price": 10, "prepTime": 2, "isVeg": true, "available": true, "emoji": "☕" },
+  { "id": "m10", "name": "Fresh Lime Juice", "category": "Beverages", "price": 20, "prepTime": 3, "isVeg": true, "available": true, "emoji": "🍋" }
+]
